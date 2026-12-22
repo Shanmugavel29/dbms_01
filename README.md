@@ -1,4 +1,3 @@
-<img width="1500" height="945" alt="exp1-output" src="https://github.com/user-attachments/assets/1e9aaa01-5565-42de-b8e7-79ea9d8cb9aa" />
 [EXP-1-CREATE-ALTER-INSERT.md](https://github.com/user-attachments/files/36705138/EXP-1-CREATE-ALTER-INSERT.md)
 # DBMS PRACTICAL – EXPERIMENT 1
 **Student Name:** SHANMUGAVEL RM  
