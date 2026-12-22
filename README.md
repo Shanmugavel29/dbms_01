@@ -1,3 +1,4 @@
+
 [EXP-1-CREATE-ALTER-INSERT.md](https://github.com/user-attachments/files/36705138/EXP-1-CREATE-ALTER-INSERT.md)
 # DBMS PRACTICAL – EXPERIMENT 1
 **Student Name:** SHANMUGAVEL RM  
@@ -75,7 +76,7 @@ SELECT * FROM Student;
 ```
 
 ## OUTPUT
-![Experiment 1 MySQL Output](images/exp1-output.png)
+![Experiment 1 MySQL Output](images/exp1-output.png)<img width="1500" height="945" alt="exp1-output" src="https://github.com/user-attachments/assets/9d899be8-65d0-42b2-8650-041efc06df68" />
 
 *Note: The image is an illustrative representation of the expected MySQL output. Run the SQL statements in MySQL to obtain your actual execution output.*
 
