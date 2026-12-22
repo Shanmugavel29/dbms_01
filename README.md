@@ -3,7 +3,7 @@
 # DBMS PRACTICAL – EXPERIMENT 1
 **Student Name:** SHANMUGAVEL RM  
 **Register Number:** 212222230142  
-**Experiment Date:** __________
+**Experiment Date:** 27/10/2026
 
 ## EXPERIMENT NO: 1
 ## TITLE: CREATE, ALTER AND INSERT OPERATIONS
