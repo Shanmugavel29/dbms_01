@@ -1,5 +1,3 @@
-
-[EXP-1-CREATE-ALTER-INSERT.md](https://github.com/user-attachments/files/36705138/EXP-1-CREATE-ALTER-INSERT.md)
 # DBMS PRACTICAL – EXPERIMENT 1
 **Student Name:** SHANMUGAVEL RM  
 **Register Number:** 212222230142  
